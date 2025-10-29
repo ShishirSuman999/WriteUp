@@ -7,7 +7,7 @@ It allows users to **create, edit, and delete notes** directly in their browser 
 
 ## 🌐 Live Demo
 
-🔗 **Live Project:** [https://shishirsuman999.github.io/WriteUp/](https://shishirsuman999.github.io/WriteUp/)
+🔗 **Try WriteUp here:** [https://shishirsuman999.github.io/WriteUp/](https://shishirsuman999.github.io/WriteUp/)
 
 ---
 
